@@ -1,8 +1,11 @@
 # 1.0.0
 
-## Changes
+## New features:
 
-- Added base source code
+- Read custom styles from external CSS file
+- Config file
+- Mica effect
+- Native controls
 
 ## New integrations
 
