@@ -3,7 +3,6 @@
 ## New features:
 
 - Read custom styles from external CSS file
-- Config file
 - Mica effect
 - Native controls
 
