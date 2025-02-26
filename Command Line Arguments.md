@@ -1,5 +1,3 @@
-# Command Line Arguments
-
 You can use command line arguments for configuring your instance.
 
 | Argument     | Description |

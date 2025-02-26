@@ -7,7 +7,7 @@
 - Native controls
 - PWA-like mode
 
-## New integrations
+## New integrations:
 
 - `fix-account-popup`
 - `fix-filter-box`
