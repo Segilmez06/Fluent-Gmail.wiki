@@ -1,1 +1,6 @@
-Welcome to the Fluent-Gmail wiki!
+# Fluent Gmail Wiki
+
+This wiki contains:
+- Changelog
+- Roadmap
+- Command Line Arguments
