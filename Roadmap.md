@@ -3,8 +3,8 @@
 - [x] CI/CD
 - [x] Wiki
 - [x] Release/Changelog notes on Wiki
-- [ ] Disable custom CSS with args
-- [ ] PWA-like mode
+- [x] Disable custom CSS with args
+- [x] PWA-like mode
 - [ ] Release
 
 # Future releases
