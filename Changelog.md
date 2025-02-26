@@ -2,9 +2,10 @@
 
 ## New features:
 
-- Read custom styles from external CSS file
+- Read custom CSS file
 - Mica effect
 - Native controls
+- PWA-like mode
 
 ## New integrations
 
